@@ -1,0 +1,10 @@
+{
+    "sequence": {
+        "expenses_sequence": [],
+        "income_sequence": []
+    },
+    "transaction": {
+        "expenses": {},
+        "income": {}
+    }
+}
